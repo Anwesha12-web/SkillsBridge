@@ -4,7 +4,7 @@ const variants = {
   primary:
     'bg-violet-600 text-white shadow-glow hover:bg-violet-700 active:bg-violet-800 disabled:bg-slate-200 disabled:text-slate-500 disabled:shadow-none',
   secondary:
-    'bg-white text-navy-900 border border-slate-300 hover:bg-slate-50 active:bg-slate-100 disabled:text-slate-400',
+    'bg-white text-navy-900 border border-slate-300 hover:bg-slate-50 active:bg-slate-100 disabled:text-slate-500',
   ghost: 'text-slate-700 hover:bg-slate-100 active:bg-slate-200',
   dark: 'bg-navy-900 text-white hover:bg-navy-800 active:bg-navy-950',
   danger: 'bg-rose-600 text-white hover:bg-rose-700 active:bg-rose-800',
@@ -14,7 +14,7 @@ const variants = {
 }
 
 const sizes = {
-  sm: 'h-9 px-3.5 text-sm gap-1.5',
+  sm: 'h-10 px-3.5 text-sm gap-1.5',
   md: 'h-11 px-5 text-sm gap-2',
   lg: 'h-12 px-6 text-[15px] gap-2',
   icon: 'h-10 w-10',

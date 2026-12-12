@@ -81,7 +81,7 @@ export default function PeopleProfile() {
           <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-slate-600">
             {user.location && (
               <span className="inline-flex items-center gap-1.5">
-                <MapPin className="h-4 w-4 text-slate-400" /> {user.location}
+                <MapPin className="h-4 w-4 text-slate-500" /> {user.location}
               </span>
             )}
             <span className="inline-flex items-center gap-1.5">
@@ -89,10 +89,10 @@ export default function PeopleProfile() {
               {user.rating > 0 ? user.rating.toFixed(1) : 'New'} ({user.exchanges} exchanges)
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <Clock className="h-4 w-4 text-slate-400" /> {user.availability}
+              <Clock className="h-4 w-4 text-slate-500" /> {user.availability}
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <Globe2 className="h-4 w-4 text-slate-400" /> {(user.languages || []).join(', ')}
+              <Globe2 className="h-4 w-4 text-slate-500" /> {(user.languages || []).join(', ')}
             </span>
           </div>
 
@@ -135,7 +135,7 @@ export default function PeopleProfile() {
                   className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm"
                 >
                   <span className="font-medium text-slate-700">{w.skill}</span>
-                  <span className="text-[11px] font-semibold text-slate-400">{w.priority}</span>
+                  <span className="text-[11px] font-semibold text-slate-500">{w.priority}</span>
                 </span>
               ))}
               {!(user.wants || []).length && (
@@ -178,7 +178,7 @@ export default function PeopleProfile() {
                 <CategoryBadge key={c} category={c} />
               ))}
             </div>
-            <p className="mt-5 text-xs text-slate-400">Member since {user.joinedAt}</p>
+            <p className="mt-5 text-xs text-slate-500">Member since {user.joinedAt}</p>
           </div>
         </div>
       </div>

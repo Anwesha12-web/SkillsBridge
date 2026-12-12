@@ -43,7 +43,7 @@ export function ToastProvider({ children }) {
             <p className="flex-1 text-sm text-slate-700">{t.message}</p>
             <button
               onClick={() => dismiss(t.id)}
-              className="rounded-md p-1 text-slate-400 transition hover:bg-slate-100 hover:text-slate-600"
+              className="rounded-md p-1 text-slate-500 transition hover:bg-slate-100 hover:text-slate-600"
               aria-label="Dismiss notification"
             >
               <X className="h-4 w-4" />

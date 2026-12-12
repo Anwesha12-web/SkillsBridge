@@ -1,4 +1,3 @@
-import { Link, useNavigate } from 'react-router-dom'
 import {
   ArrowRight,
   Clock,
@@ -25,7 +24,7 @@ function Stat({ icon: Icon, label, value, hint, tone }) {
         <span className={`flex h-10 w-10 items-center justify-center rounded-xl ${tone}`}>
           <Icon className="h-5 w-5" />
         </span>
-        {hint && <span className="text-[11px] font-medium text-slate-400">{hint}</span>}
+        {hint && <span className="text-[11px] font-medium text-slate-500">{hint}</span>}
       </div>
       <p className="mt-3 text-2xl font-extrabold text-ink">{value}</p>
       <p className="text-[13px] text-slate-500">{label}</p>
@@ -35,7 +34,6 @@ function Stat({ icon: Icon, label, value, hint, tone }) {
 
 export default function Dashboard() {
   const { currentUser, users, requests, getUser } = useApp()
-  const navigate = useNavigate()
 
   const matches = rankMatches(currentUser, users).filter(
     (m) => m.score > 0 && (m.teachMe.length > 0 || m.learnFromMe.length > 0),
@@ -175,7 +173,7 @@ export default function Dashboard() {
                   <li key={c.label} className="flex items-center gap-2 text-slate-600">
                     <span
                       className={`flex h-4 w-4 items-center justify-center rounded-full text-[10px] font-bold ${
-                        c.done ? 'bg-emerald-100 text-emerald-600' : 'bg-slate-100 text-slate-400'
+                        c.done ? 'bg-emerald-100 text-emerald-600' : 'bg-slate-100 text-slate-500'
                       }`}
                     >
                       {c.done ? '✓' : '·'}
@@ -266,11 +264,6 @@ export default function Dashboard() {
         </Card>
       )}
 
-      <div className="flex flex-wrap gap-2">
-        <Button variant="soft" size="sm" onClick={() => navigate('/explore')}>
-          Browse all members <ArrowRight className="h-4 w-4" />
-        </Button>
-      </div>
     </div>
   )
 }

@@ -70,7 +70,7 @@ function SidebarContent({ onNavigate }) {
       </div>
 
       <nav className="flex-1 space-y-1 overflow-y-auto px-3 py-3">
-        <p className="px-3 pb-1 pt-2 text-[11px] font-bold uppercase tracking-wider text-slate-400">
+        <p className="px-3 pb-1 pt-2 text-[11px] font-bold uppercase tracking-wider text-slate-500">
           Workspace
         </p>
         {nav.map((item) => (
@@ -92,7 +92,7 @@ function SidebarContent({ onNavigate }) {
           </NavLink>
         ))}
 
-        <p className="px-3 pb-1 pt-5 text-[11px] font-bold uppercase tracking-wider text-slate-400">
+        <p className="px-3 pb-1 pt-5 text-[11px] font-bold uppercase tracking-wider text-slate-500">
           Quick actions
         </p>
         <NavLink
@@ -128,7 +128,7 @@ function SidebarContent({ onNavigate }) {
           </div>
           <button
             onClick={handleLogout}
-            className="rounded-lg p-2 text-slate-400 transition hover:bg-rose-50 hover:text-rose-600"
+            className="rounded-lg p-2 text-slate-500 transition hover:bg-rose-50 hover:text-rose-600"
             aria-label="Sign out"
             title="Sign out"
           >

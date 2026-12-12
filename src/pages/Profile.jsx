@@ -234,7 +234,7 @@ export default function Profile() {
                       removeOffer(o.id)
                       toast(`Removed ${o.skill} from your offers.`, 'info')
                     }}
-                    className="rounded-lg p-1.5 text-slate-400 transition hover:bg-rose-50 hover:text-rose-600"
+                    className="rounded-lg p-1.5 text-slate-500 transition hover:bg-rose-50 hover:text-rose-600"
                     aria-label={`Remove ${o.skill}`}
                   >
                     <Trash2 className="h-4 w-4" />
@@ -272,7 +272,7 @@ export default function Profile() {
                       removeWant(w.id)
                       toast(`Removed ${w.skill} from your goals.`, 'info')
                     }}
-                    className="rounded-lg p-1.5 text-slate-400 transition hover:bg-rose-50 hover:text-rose-600"
+                    className="rounded-lg p-1.5 text-slate-500 transition hover:bg-rose-50 hover:text-rose-600"
                     aria-label={`Remove ${w.skill}`}
                   >
                     <Trash2 className="h-4 w-4" />

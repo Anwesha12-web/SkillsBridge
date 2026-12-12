@@ -116,7 +116,7 @@ export default function Requests() {
                         {tab === 'incoming' ? 'Incoming' : 'Sent'}
                       </span>
                       <StatusBadge status={r.status} />
-                      <span className="text-[11px] text-slate-400">{timeAgo(r.createdAt)}</span>
+                      <span className="text-[11px] text-slate-500">{timeAgo(r.createdAt)}</span>
                     </div>
 
                     <div className="mt-2 flex flex-wrap items-center gap-2 text-sm">
@@ -132,7 +132,7 @@ export default function Requests() {
 
                     {r.message && (
                       <p className="mt-3 flex gap-2 rounded-xl bg-slate-50 p-3 text-sm leading-relaxed text-slate-600">
-                        <MessageSquare className="mt-0.5 h-4 w-4 shrink-0 text-slate-400" />
+                        <MessageSquare className="mt-0.5 h-4 w-4 shrink-0 text-slate-500" />
                         {r.message}
                       </p>
                     )}

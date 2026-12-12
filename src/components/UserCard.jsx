@@ -60,7 +60,7 @@ export default function UserCard({ user, match, showMatch = false, className = '
               className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2 py-1 text-[11px] font-semibold text-slate-700"
             >
               {o.skill}
-              <span className="text-slate-400">· {o.level}</span>
+              <span className="text-slate-500">· {o.level}</span>
             </span>
           ))}
           {(user.offers || []).length > 2 && (
@@ -69,7 +69,7 @@ export default function UserCard({ user, match, showMatch = false, className = '
             </span>
           )}
           {(user.offers || []).length === 0 && (
-            <span className="text-[11px] text-slate-400">No skills listed yet</span>
+            <span className="text-[11px] text-slate-500">No skills listed yet</span>
           )}
         </div>
 
@@ -96,7 +96,7 @@ export default function UserCard({ user, match, showMatch = false, className = '
           <button
             onClick={() => setOpen(true)}
             disabled={!(user.offers || []).length}
-            className="inline-flex h-9 flex-1 items-center justify-center gap-1.5 rounded-xl bg-violet-600 text-[13px] font-semibold text-white transition hover:bg-violet-700 disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-400"
+            className="inline-flex h-9 flex-1 items-center justify-center gap-1.5 rounded-xl bg-violet-600 text-[13px] font-semibold text-white transition hover:bg-violet-700 disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-500"
           >
             <MessageSquarePlus className="h-3.5 w-3.5" /> Exchange
           </button>

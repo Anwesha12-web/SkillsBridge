@@ -168,9 +168,6 @@ export default function Landing() {
 
         <div className="container-page relative grid items-center gap-14 py-16 lg:grid-cols-2 lg:py-24">
           <div className="animate-fade-up">
-            <Badge tone="violet" className="mb-5">
-              <Sparkles className="h-3.5 w-3.5" /> Peer-to-peer skill exchange
-            </Badge>
             <h1 className="text-4xl font-extrabold leading-[1.05] tracking-tight text-ink sm:text-5xl lg:text-6xl">
               Trade what you know for what you want to{' '}
               <span className="gradient-text">learn.</span>
@@ -241,7 +238,7 @@ export default function Landing() {
                     </div>
                     <div className="text-right">
                       <p className="text-sm font-extrabold text-violet-600">{m.score}</p>
-                      <p className="text-[10px] font-medium text-slate-400">match</p>
+                      <p className="text-[10px] font-medium text-slate-500">match</p>
                     </div>
                   </div>
                 ))}
@@ -291,7 +288,6 @@ export default function Landing() {
       <section id="how" className="bg-white py-20">
         <div className="container-page">
           <div className="mx-auto max-w-2xl text-center">
-            <Badge tone="violet" className="mb-4">How it works</Badge>
             <h2 className="text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
               Three steps to your next skill
             </h2>
@@ -341,7 +337,6 @@ export default function Landing() {
         <div className="container-page">
           <div className="flex flex-col items-start justify-between gap-4 md:flex-row md:items-end">
             <div className="max-w-xl">
-              <Badge tone="violet" className="mb-4">Platform</Badge>
               <h2 className="text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
                 Everything a skill swap needs
               </h2>
@@ -372,7 +367,6 @@ export default function Landing() {
       <section className="bg-white py-20">
         <div className="container-page grid items-center gap-12 lg:grid-cols-2">
           <div>
-            <Badge tone="violet" className="mb-4">Explainable matching</Badge>
             <h2 className="text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
               Know exactly <span className="gradient-text">why</span> someone is a good fit
             </h2>
@@ -442,7 +436,6 @@ export default function Landing() {
       <section className="bg-canvas py-20">
         <div className="container-page">
           <div className="mx-auto max-w-2xl text-center">
-            <Badge tone="violet" className="mb-4">Explore</Badge>
             <h2 className="text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
               Something for every curiosity
             </h2>
@@ -469,7 +462,6 @@ export default function Landing() {
       <section id="stories" className="bg-white py-20">
         <div className="container-page">
           <div className="mx-auto max-w-2xl text-center">
-            <Badge tone="violet" className="mb-4">Stories</Badge>
             <h2 className="text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
               People are already swapping skills
             </h2>

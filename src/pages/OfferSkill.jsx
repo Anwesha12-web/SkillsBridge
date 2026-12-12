@@ -160,7 +160,7 @@ export default function OfferSkill() {
 
         <div className="space-y-6">
           <div className="card p-5">
-            <p className="text-xs font-bold uppercase tracking-wide text-slate-400">Live preview</p>
+            <p className="text-xs font-bold uppercase tracking-wide text-slate-500">Live preview</p>
             <div className="mt-3 rounded-xl border border-slate-100 bg-slate-50/60 p-4">
               <div className="flex items-start justify-between gap-2">
                 <h3 className="font-bold text-ink">{form.skill || 'Your skill'}</h3>
